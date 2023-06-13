@@ -18,5 +18,8 @@
 # Home Page (logged in)
 ![](https://i.imgur.com/JEiZWKJ.png)
 
+# Reviews Page
+![](https://i.imgur.com/3NSBP3S.png)
+
 # Professor Page
 ![](https://i.imgur.com/mHKjMB9.png)
