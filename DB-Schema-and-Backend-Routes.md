@@ -1,10 +1,8 @@
 ## DB Schema
-***
 
-![](https://i.imgur.com/UQFmJ29.png)
+![](https://i.imgur.com/bX9o9jN.png)
 
 ## Backend Routes
-***
 
 ### Users
 `GET /api/users`
