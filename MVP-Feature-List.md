@@ -28,7 +28,7 @@ DebateMyProfessors is a website for students to review professors, see other rev
 
 ## 6. Debates
 * Logged in users can create a debate between two professors.
-* The debate page shows the winner of the debate. Debate results don't persist in the database and are lost on navigating away from the debate page.
+* The debate page shows the winner of the debate. Debate results don't persist in the database, but the details of the debate do, and it can be simulated repeatedly.
 
 # Bonus Features
 
