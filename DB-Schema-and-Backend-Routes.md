@@ -1,7 +1,7 @@
 ## DB Schema
 ***
 
-![](https://i.imgur.com/yCdeC6A.png)
+![](https://i.imgur.com/1xzgSGM.png)
 
 ## Backend Routes
 ***
