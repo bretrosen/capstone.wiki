@@ -30,4 +30,15 @@
     * I can log out of my account and be redirected to the search page, so that I can easily log out to keep my information secure.
 
 # Reviews
-*
+
+## Viewing Reviews
+
+* As a logged in or logged out user, I want to be able to view the most recent reviews.
+  * When I'm on the `/reviews` page, I can view a summarized view of the twenty most recently posted reviews, so that I can read current information on professors.
+
+* As a logged in or logged out user, I want to be able to view a specific review.
+  * When I'm on the `/reviews/:id` page, I can view the full content of the review, so that I can find detailed information on reviews I'm interested in.
+
+## Creating Reviews
+
+* As a logged in user, I want to be able to post new reviews.
