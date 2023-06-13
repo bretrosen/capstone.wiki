@@ -37,8 +37,44 @@
   * When I'm on the `/reviews` page, I can view a summarized view of the twenty most recently posted reviews, so that I can read current information on professors.
 
 * As a logged in or logged out user, I want to be able to view a specific review.
-  * When I'm on the `/reviews/:id` page, I can view the full content of the review, so that I can find detailed information on reviews I'm interested in.
+  * When I'm on the `/reviews/:id` page, I can view the full content of the review, so that I can find detailed information on a professor I'm interested in.
 
 ## Creating Reviews
 
 * As a logged in user, I want to be able to post new reviews.
+  * When I'm on the `/new-review` page, I can write and submit a new review, so I that I can share my thoughts on a professor.
+
+## Updating Reviews
+
+* As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the review anywhere that review appears.
+  * When I'm on the `/reviews`, `/reviews/:id`, or `/users/:id/reviews` pages, I can click "Edit" to make permanent changes to reviews I have posted.
+
+## Deleting Reviews
+
+* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the review anywhere that review appears.
+  * When I'm on the `/reviews`, `/reviews/:id`, or `/users/:id/reviews` pages, I can click "Delete" to permanently delete a review I have posted.
+
+# Professors
+
+## Viewing Professors
+
+* As a logged in or logged out user, I want to be able to view details of all the professors.
+  * When I'm on the `/profs` page, I can view aggregate review data for the twenty most recently added professors, so that I can compare review data for professors.
+
+* As a logged in or logged out user, I want to be able to view details of a specific professor.
+  * When I'm on the `/profs/:id` page, I can view aggregate review data and all reviews for a professor, so that I can find detailed information on a professor I'm interested in.
+
+## Creating Professors
+
+* As a logged in user, I want to be able to add a new professor to the site.
+  * When I'm on the `/new-prof` page, I can add details for and submit a new prof, in case there is a professor I want to review who isn't on the site.
+
+## Updating Professors
+
+* As a logged in user, I want to be able to edit details for a professor by clicking an Edit button associated with the professor anywhere that professor appears.
+  * When I'm on the `/profs`, `/profs/:id`, or `/users/:id/profs` pages, I can click "Edit" to make permanent changes to a professor I have added.
+
+## Deleting Professors
+
+* As a logged in user, I want to be able to delete a professor I added by clicking a Delete button associated with the professor anywhere that professor appears.
+  * When I'm on the `/profs`, `/profs/:id`, or `/users/:id/profs` pages, I can click "Delete" to permanently delete a professor I have added.
