@@ -37,3 +37,6 @@ DebateMyProfessors is a website for students to review professors, see other rev
 
 ## 8. Search
 * All users can search for a professor and view their reviews.
+
+## 9. Likes
+* Logged in users can like a review.
