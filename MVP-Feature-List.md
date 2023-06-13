@@ -12,18 +12,19 @@ DebateMyProfessors is a website for students to review professors, see other rev
 ## 3. Reviews
 * Logged in users can post reviews of a professor.
 * Logged in users can edit and delete their own reviews.
-* All users can view all reviews.
-* The reviews page shows aggregate data for all reviews of a professor, and the last 20 reviews of a professor.
+* All users can view reviews.
 
 ## 4. Professors
 * Logged in users can add new professors to the site.
 * Logged in users can edit the details for a professor they added and delete the professor from the site.
+* All users can view details for a professor.
+* The professor details page shows aggregate data for all reviews of a professor, and the last 20 reviews of a professor.
 
 # Future Features
 
 ## 5. Courses
 * Logged in users can add new courses to the site.
-* Logged in users can edit the details for a course they added and delete the course from the site.
+* All users can view courses.
 
 ## 6. Debates
 * Logged in users can create a debate between two professors.
