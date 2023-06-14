@@ -31,7 +31,7 @@
 `GET /api/reviews/<int:id>`
 * Returns information for a single review
 
-`POST /api/reviews`
+`POST /api/reviews/new`
 * Creates a new review
 
 `PUT /api/reviews/<int:id>`
